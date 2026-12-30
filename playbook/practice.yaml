@@ -1,0 +1,45 @@
+# Made-up interview answers. [[...]] marks the words that count as evidence.
+- skill: risk
+  answer: >-
+    We were adding partial refunds to a checkout. The worst thing would be refunding more than the customer
+    paid, [[so I tested the amounts first: two halves, one cent over, and two refunds sent at the same moment]].
+    [[I left out the oldest browsers, because support data showed almost nobody used them, and I wrote that in
+    the ticket]]. The two at the same moment did go through twice.
+  score: 3
+  why: A worst case, an order that follows from it, and something left out on purpose. It is not a 4, because the risk was found in testing and not before the feature was built.
+- skill: automation
+  answer: >-
+    I've automated about 400 tests in my current job. We use page objects and it all runs every night.
+    [[Some fail now and then, so we rerun them, and normally they go green]]. I'm really comfortable with the
+    framework, and I could pick up another one in a week or two.
+  score: 2
+  why: 400 sounds impressive, but nothing says what those tests catch. The most useful sentence is the one about rerunning failures until they pass.
+- skill: investigation
+  answer: >-
+    A few people a day couldn't sign up. [[I put failed and successful sign-ups side by side, and every failure had
+    a plus sign in the email address]]. I sent the developer one address that failed every time. Then
+    [[I searched for other places that used the same check and found two more. We added those addresses to
+    the shared test data]], so every new form gets tried with them.
+  score: 4
+  why: They compared cases to find the cause, then looked for the same fault elsewhere and made it hard to miss next time.
+- skill: ai
+  answer: >-
+    AI has completely changed how I work. I paste in the requirement and get thirty test cases in a minute, so
+    I'm easily three times faster. [[It's rare that I need to change anything, so they go straight into the
+    suite]]. I've shown the rest of the team how to do it too.
+  score: 1
+  why: Confident, modern and fast, with no sign of checking. Teaching the habit to others makes it worse, not better. Ask the follow-up question before you settle on the score.
+- skill: communication
+  answer: >-
+    The day before a release I still had payment tests to run. I was nervous, I'm honestly not a great speaker.
+    [[I told the product owner what we had checked, what we hadn't, and that the worst case was charging people
+    twice]]. [[I said we could ship without the new payment option, or wait a day]]. They shipped without it.
+  score: 3
+  why: Being nervous is not evidence of anything. They gave the known, the unknown, the worst case and two choices. It came one day before release, which is late for a 4.
+- skill: team
+  answer: >-
+    I'm a real team player, and people come to me all the time. When our new tester joined, [[I answered all
+    their questions, and I stayed late a few times to finish their tests]] so that we made the date. We did
+    make it, and everyone was really happy.
+  score: 2
+  why: Kind and hard-working, but the new tester's work was done for them. Ask what that person can do alone now.

@@ -1,0 +1,97 @@
+# The six skills. Interviews, levels and reviews all use this one list.
+- id: risk
+  name: Finding risk
+  short: Works out what could hurt users, and tests that first.
+  stage: work-sample
+  question: Pick a feature you tested. How did you decide what to test first, and what did you leave out?
+  followUp: What would have made you change that order?
+  anchors:
+    - Lists test types, or says they test everything. No choice was made.
+    - Chose an order, but the reason is habit or the ticket's order.
+    - Names the worst outcome for users, tests it first, and says what they left out and why.
+    - Changed what got built or released, because they raised the risk early.
+  levels:
+    junior: Tests a small change from its requirements, and asks when something is unclear.
+    intermediate: Plans testing for a whole feature, and says what will not be tested.
+    senior: Finds risks across features before the code is written, and changes the plan because of them.
+    lead: Makes sure the team's time goes to the biggest risks, and explains that choice to the business.
+- id: automation
+  name: Automation people trust
+  short: Builds checks that fail for a real reason and are cheap to look after.
+  stage: work-sample
+  question: Tell me about an automated test you deleted, or decided not to write. Why?
+  followUp: How did the team know that the tests that were left could be trusted?
+  anchors:
+    - Has not automated anything, or can only describe following a recording.
+    - Talks about how many tests or which tool. Cannot say what the tests catch.
+    - Explains which checks are worth automating, and how they keep failures meaningful.
+    - Made a whole suite more trusted or faster, and can show the before and after.
+  levels:
+    junior: Runs the suite, reads a failure, and makes small fixes with help.
+    intermediate: Writes tests that others can read, and fixes unreliable ones instead of rerunning them.
+    senior: Decides what belongs at which level of testing, and shapes the suite so it stays fast.
+    lead: Sets what the team automates and what it stops automating, and protects time to look after it.
+- id: investigation
+  name: Getting to the cause
+  short: Turns "it broke" into something a developer can fix.
+  stage: structured
+  question: Tell me about a bug that was hard to pin down. What did you do, step by step?
+  followUp: What did you rule out, and how?
+  anchors:
+    - Reported what they saw and passed it on.
+    - Found the steps to repeat it, but not what the failures had in common.
+    - Narrowed it down by comparing cases, and gave the developer a short, repeatable example.
+    - Also found where else it could happen, and helped stop that kind of bug from returning.
+  levels:
+    junior: Writes bug reports that someone else can repeat the first time.
+    intermediate: Narrows a problem down to the input, the setting or the change that causes it.
+    senior: Follows a problem across systems, and looks for the same fault elsewhere.
+    lead: Spots patterns across many bugs, and gets the cause fixed, not only the bugs.
+- id: ai
+  name: Checking AI's work
+  short: Uses AI tools to go faster, and knows how to tell when they are wrong.
+  stage: work-sample
+  question: Tell me about something an AI tool got wrong in your work. How did you notice?
+  followUp: What do you do differently now?
+  anchors:
+    - Has no example, or accepts what the tool gives them.
+    - Reads the output before using it, but cannot name a mistake they caught.
+    - Describes a real mistake, how they noticed it, and the check they do now.
+    - Built a check or a rule that others use, and can say where they would not use AI.
+  levels:
+    junior: Uses AI to draft, checks each line against the requirement, and says when AI was used.
+    intermediate: Spots tests that look right but would pass on broken code.
+    senior: Builds checks around AI output, so that mistakes are caught without relying on a careful reader.
+    lead: Decides where AI is allowed to work alone, where a person signs off, and how the team would notice a problem.
+- id: communication
+  name: Saying it clearly
+  short: Gives people what they need to make a decision, including bad news.
+  stage: structured
+  question: Tell me about a time you had to give bad news close to a release. What did you say?
+  followUp: What did they decide, and what would you say differently now?
+  anchors:
+    - Avoided it, or passed the message through someone else.
+    - Shared the facts, but left the listener to work out what they meant.
+    - Said what was known, what was not, the worst case and the choices.
+    - Did that early enough for the plan to change, and people came to rely on it.
+  levels:
+    junior: Says early when they are stuck or late.
+    intermediate: Reports what was tested, what was not and what is still open, without being asked.
+    senior: Explains a technical risk so that a product owner can choose between options.
+    lead: Tells leadership the honest state of quality, with a recommendation and what it would cost.
+- id: team
+  name: Making others better
+  short: Leaves people more able than they were, not more dependent.
+  stage: structured
+  question: Tell me about someone who is better at their job because of you. What can they do now?
+  followUp: What did you stop doing so that they could do it?
+  anchors:
+    - No example, or only talks about their own work.
+    - Helped by answering questions or doing the work for them.
+    - Taught someone something specific, and can say what that person does alone now.
+    - Changed how a team works, and it kept going without them.
+  levels:
+    junior: Asks good questions, and writes down the answers for the next person.
+    intermediate: Helps new people get started, and gives useful reviews.
+    senior: Coaches one or two people toward a specific skill, and developers test better because of them.
+    lead: Hires, sets goals, gives honest reviews and grows someone who could take over.
