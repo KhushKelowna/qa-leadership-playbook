@@ -1,0 +1,22 @@
+# The bar for each role: the lowest interview score that meets it, per skill.
+# "mustHave" skills can never be the one gap that a panel discusses.
+- id: junior
+  name: Junior QA engineer
+  summary: Does well-defined work well, and is learning quickly.
+  bar: { risk: 2, automation: 1, investigation: 2, ai: 1, communication: 2, team: 1 }
+  mustHave: [investigation, communication]
+- id: intermediate
+  name: Intermediate QA engineer
+  summary: Owns the testing of a feature without being chased.
+  bar: { risk: 3, automation: 2, investigation: 3, ai: 2, communication: 2, team: 2 }
+  mustHave: [risk, investigation]
+- id: senior
+  name: Senior QA engineer
+  summary: Owns the quality of a whole area, and lifts the people around them.
+  bar: { risk: 4, automation: 3, investigation: 3, ai: 3, communication: 3, team: 3 }
+  mustHave: [risk, automation]
+- id: lead
+  name: QA lead
+  summary: Gets results through other people. A different job, not a bigger senior role.
+  bar: { risk: 3, automation: 2, investigation: 3, ai: 3, communication: 4, team: 4 }
+  mustHave: [communication, team]

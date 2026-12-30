@@ -1,0 +1,33 @@
+- id: listen
+  days: Days 1 to 30
+  title: Listen, and write down what is true
+  do:
+    - Talk to every person on the team alone. Ask what slows them down and what they would stop doing.
+    - Ask three developers, a product owner and someone in support what quality problem costs them the most.
+    - Watch one release from start to finish without changing it.
+    - Read the last 20 bugs that customers found, and sort them by cause.
+    - Run the test suite yourself, and list which failures people ignore.
+  avoid: Announcing a new tool or process.
+  done: You have one page on where quality hurts, and the team agrees that it is right.
+- id: fix
+  days: Days 31 to 60
+  title: Fix one thing that people feel
+  do:
+    - Pick one problem from the page that the team can fix in a month.
+    - Write down the number today, so that you can tell whether it worked.
+    - Let someone on the team lead it. Your job is to clear the way.
+    - Agree with each person on what good work looks like at their level.
+    - Start a short monthly update to leadership, even if the news is dull.
+  avoid: Starting three improvements at once.
+  done: One number has moved, and someone other than you can explain why.
+- id: direct
+  days: Days 61 to 90
+  title: Set a direction, and hand things over
+  do:
+    - Set two or three goals for the next quarter with the team, each with a starting number.
+    - Say what the team will stop doing to make room.
+    - Decide where AI may work alone and where a person signs off.
+    - Give each person one thing to own, and one skill to grow.
+    - Tell leadership what you need, what it costs and what happens without it.
+  avoid: Being the person every release waits for.
+  done: You can take a week off, and the release still goes out.

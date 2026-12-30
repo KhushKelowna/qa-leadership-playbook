@@ -1,0 +1,23 @@
+# Example goals. All numbers are made up.
+rewrites:
+  - vague: Improve test automation.
+    better: Every check that guards sign-up and payment runs on every change, up from 9 of 20 today.
+    why: It names what matters, where the team is now and when it is done.
+  - vague: Find more bugs.
+    better: Bugs that customers find first go from 12 a quarter to 6.
+    why: Counting bugs found rewards noise. This counts the ones that got past the team.
+  - vague: Use AI in testing.
+    better: AI drafts the first version of test cases for every new feature, and a person's review finds fewer than 1 in 10 that need rewriting, down from 4 in 10.
+    why: Using a tool is not a result. Useful drafts are.
+objectives:
+  - title: People can trust a red test
+    results:
+      - { goal: Tests that both pass and fail on the same code, from: 8%, to: 2%, source: Test run history, watch: Number of tests deleted or switched off }
+      - { goal: Time from a failed run to a named cause, from: 2 days, to: 4 hours, source: Failure log, watch: Failures closed as "unknown" }
+  - title: Customers find fewer problems before we do
+    results:
+      - { goal: Bugs first reported by customers each quarter, from: "12", to: "6", source: Support tickets tagged as bugs, watch: Support tickets with no tag }
+      - { goal: Releases that need an urgent fix, from: 1 in 6, to: 1 in 12, source: Release log, watch: How often we release }
+  - title: Nobody is the only person who can do something
+    results:
+      - { goal: Test areas that at least two people can run, from: 4 of 10, to: 9 of 10, source: Team skills list, watch: Overtime in release weeks }
