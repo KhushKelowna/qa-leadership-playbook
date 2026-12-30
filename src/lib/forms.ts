@@ -56,6 +56,6 @@ const MONTHLY = `# Quality update: <month>
 `;
 
 function ninetyDays(book: Playbook): string {
-  const parts = book.phases.map((phase) => `## ${phase.days}: ${phase.title}\n\n${phase.do.map((item) => `- [ ] ${item}`).join("\n")}\n\n**Not yet:** ${phase.avoid}\n\n**Done when:** ${phase.done}`);
+  const parts = book.phases.map((phase) => `## ${phase.days}: ${phase.title}\n\n${phase.do.map((item) => `- [ ] ${item}`).join("\n")}\n\n**Avoid:** ${phase.avoid}\n\n**Done when:** ${phase.done}`);
   return `${["# A new QA lead's first 90 days", ...parts].join("\n\n")}\n`;
 }

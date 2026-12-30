@@ -240,7 +240,7 @@ ${list([
 
 function ninetyDays(book: Playbook): string {
   const phases = book.phases
-    .map((p, i) => band(`<p class="days">${esc(p.days)}</p><h2>${esc(p.title)}</h2>${list(p.do.map(esc))}<div class="ends"><p><strong>Not yet:</strong> ${esc(p.avoid)}</p><p><strong>Done when:</strong> <mark>${esc(p.done)}</mark></p></div>`, i % 2 ? "tint" : ""))
+    .map((p, i) => band(`<p class="days">${esc(p.days)}</p><h2>${esc(p.title)}</h2>${list(p.do.map(esc))}<div class="ends"><p><strong>Avoid:</strong> ${esc(p.avoid)}</p><p><strong>Done when:</strong> <mark>${esc(p.done)}</mark></p></div>`, i % 2 ? "tint" : ""))
     .join("\n");
   const body = [
     band(`<h1>A new lead's first 90 days</h1><p>For anyone who has just started leading a QA team. Each month ends with something you can check, not a feeling.</p>`, "hero small"),
